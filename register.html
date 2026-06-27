@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clash of BaNG | Register</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="logo-link" href="index.html" aria-label="Clash of BaNG home">
+        <img src="assets/logo.png" alt="Clash of BaNG logo" class="nav-logo">
+      </a>
+
+      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-pill" href="index.html">Home</a>
+        <a class="nav-pill" href="gallery.html">Gallery</a>
+        <a class="nav-pill" href="troops.html">Troops</a>
+        <a class="nav-pill" href="about.html">About</a>
+        <a class="nav-pill active" href="register.html">Register</a>
+      </nav>
+    </header>
+
+    <main class="register-main section-cream">
+      <section class="register-title-block">
+        <h1 class="brand-title page-brand register-brand" aria-label="Clash of BaNG">
+          <span class="brand-blue">Clash of</span>
+          <span class="brand-white">BaNG</span>
+        </h1>
+        <h2>Clan Registration</h2>
+      </section>
+
+      <form class="registration-form" action="#" method="post">
+        <img src="assets/logo.png" alt="" class="form-watermark" aria-hidden="true">
+
+        <label class="sr-only" for="username">Username</label>
+        <input id="username" name="username" type="text" placeholder="username" autocomplete="username">
+
+        <label class="sr-only" for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="email address" autocomplete="email">
+
+        <label class="sr-only" for="age">Age</label>
+        <input id="age" name="age" type="text" placeholder="age" inputmode="numeric" pattern="[0-9]*">
+
+       <div class="form-box gender-field" role="group" aria-label="gender">
+  <span class="gender-title">gender :</span>
+
+  <label class="radio-label">
+    <input type="radio" name="gender" value="male">
+    male
+  </label>
+
+  <label class="radio-label">
+    <input type="radio" name="gender" value="female">
+    female
+  </label>
+</div>
+
+        <div class="select-field">
+          <label for="favoriteTroopButton">favorite troops</label>
+          <button class="select-button" id="favoriteTroopButton" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="select-value">select here</span>
+            <span class="select-arrow">▼</span>
+          </button>
+          <div class="select-options" role="listbox" aria-label="Favorite troops">
+            <button type="button" role="option" data-value="Taiga">Taiga</button>
+            <button type="button" role="option" data-value="Souta">Souta</button>
+            <button type="button" role="option" data-value="Harriera">Harriera</button>
+            <button type="button" role="option" data-value="Laefya">Laefya</button>
+            <button type="button" role="option" data-value="Reyleight">Reyleight</button>
+            <button type="button" role="option" data-value="Ramond">Ramond</button>
+            <button type="button" role="option" data-value="Aaron">Aaron</button>
+            <button type="button" role="option" data-value="Airiiss">Airiiss</button>
+            <button type="button" role="option" data-value="Hikken">Hikken</button>
+          </div>
+          <input type="hidden" name="favoriteTroop" id="favoriteTroop">
+        </div>
+
+        <div class="reason-field">
+          <label class="reason-label" for="reason">reason to join :</label>
+          <textarea id="reason" name="reason"></textarea>
+        </div>
+
+        <button class="continue-button" type="submit">Continue</button>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <p>Clash of BaNG © 2026. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

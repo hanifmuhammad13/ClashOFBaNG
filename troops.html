@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clash of BaNG | Troops</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="logo-link" href="index.html" aria-label="Clash of BaNG home">
+        <img src="assets/logo.png" alt="Clash of BaNG logo" class="nav-logo">
+      </a>
+
+      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-pill" href="index.html">Home</a>
+        <a class="nav-pill" href="gallery.html">Gallery</a>
+        <a class="nav-pill active" href="troops.html">Troops</a>
+        <a class="nav-pill" href="about.html">About</a>
+        <a class="nav-pill" href="register.html">Register</a>
+      </nav>
+    </header>
+
+    <main class="page-main troops-main">
+      <section class="page-title-block">
+        <h1 class="brand-title page-brand" aria-label="Clash of BaNG">
+          <span class="brand-blue">Clash of</span>
+          <span class="brand-white">BaNG</span>
+        </h1>
+      </section>
+
+      <section class="pattern-section content-pattern troops-pattern">
+        <h2 class="glass-title">The Troops</h2>
+        <div class="troops-grid" id="troopsGrid">
+          <article class="troop-card" tabindex="0" data-troop="Harriera">
+            <img src="assets/TroopsHarriera.png" alt="Harriera">
+            <h3>Harriera</h3>
+          </article>
+          <article class="troop-card" tabindex="0" data-troop="Souta">
+            <img src="assets/TroopsSouta.png" alt="Souta">
+            <h3>Souta</h3>
+          </article>
+          <article class="troop-card" tabindex="0" data-troop="Reyleight">
+            <img src="assets/TroopsReyleight.png" alt="Reyleight">
+            <h3>Reyleight</h3>
+          </article>
+          <article class="troop-card" tabindex="0" data-troop="Airiiss">
+            <img src="assets/TroopsAiriiss.png" alt="Airiiss">
+            <h3>Airiiss</h3>
+          </article>
+          <article class="troop-card" tabindex="0" data-troop="Ramond">
+            <img src="assets/TroopsRamond.png" alt="Ramond">
+            <h3>Ramond</h3>
+          </article>
+          <article class="troop-card" tabindex="0" data-troop="Hikken">
+            <img src="assets/TroopsHikken.png" alt="Hikken">
+            <h3>Hikken</h3>
+          </article>
+        </div>
+
+        <aside class="troop-detail" id="troopDetail" aria-live="polite" aria-hidden="true">
+          <button class="detail-close" type="button" aria-label="Close troop detail">×</button>
+          <div class="detail-image-wrap">
+            <img id="detailImage" src="assets/TroopsAiriiss.png" alt="Airiiss">
+            <h3 id="detailName">Airiiss</h3>
+          </div>
+          <div class="detail-stats">
+            <div class="bar-wrap hp-wrap">
+              <span id="detailHp">HP 3200/3200</span>
+              <div class="stat-bar hp-bar"></div>
+            </div>
+            <div class="bar-wrap mp-wrap">
+              <span id="detailMp">MP 970/970</span>
+              <div class="stat-bar mp-bar"></div>
+            </div>
+            <h4 id="detailTitle">The Shadow</h4>
+            <ul id="detailList">
+              <li>Special Ability: Iron Wall – Reduces incoming damage by 15%.</li>
+              <li>Damage Type: Physical / Single Target</li>
+              <li>Movement Speed: 350 (Ultra Fast)</li>
+            </ul>
+            <p id="detailDesc">Description: "Strikes from the shadows with poisoned daggers. Her extreme speed makes it nearly impossible for enemies to track her movement."</p>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Clash of BaNG © 2026. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
