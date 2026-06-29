@@ -471,30 +471,29 @@ button {
 .troop-detail {
   position: absolute;
   z-index: 20;
-  left: 50%;
-  top: 128px;
-  width: min(900px, calc(100% - 70px));
-  min-height: 484px;
+  width: 480px;
+  min-height: unset;
   display: grid;
-  grid-template-columns: 300px 1fr;
-  gap: 38px;
+  grid-template-columns: 140px 1fr;
+  gap: 16px;
   align-items: start;
-  padding: 55px 60px 52px;
-  background: rgba(245, 244, 216, 0.88);
+  padding: 20px 24px 20px 16px;
+  background: rgba(245, 244, 216, 0.95);
   color: var(--brown-text);
   opacity: 0;
   pointer-events: none;
-  transform: translate(-50%, 18px) scale(.985);
-  transition: opacity .22s ease, transform .22s ease;
-  box-shadow: 0 16px 30px rgba(35, 31, 25, .28);
-  backdrop-filter: blur(3px);
-  -webkit-backdrop-filter: blur(3px);
+  transform: translateY(8px) scale(0.98);
+  transition: opacity .2s ease, transform .2s ease;
+  box-shadow: 0 10px 24px rgba(35, 31, 25, 0.28);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border-radius: 16px;
 }
 
 .troop-detail.visible {
   opacity: 1;
   pointer-events: auto;
-  transform: translate(-50%, 0) scale(1);
+  transform: translateY(0) scale(1);
 }
 
 .detail-close {
@@ -516,15 +515,15 @@ button {
 }
 
 .detail-image-wrap img {
-  width: 260px;
-  height: 260px;
+  width: 120px;
+  height: 120px;
   object-fit: contain;
-  margin: 0 auto 6px;
+  margin: 0 auto 4px;
 }
 
 .detail-image-wrap h3 {
   margin: 0;
-  font-size: 44px;
+  font-size: 22px;
   line-height: 1;
   font-weight: 500;
 }
@@ -534,10 +533,10 @@ button {
 }
 
 .bar-wrap {
-  width: 300px;
-  margin: 0 auto 26px;
+  width: 100%;
+  margin: 0 auto 12px;
   text-align: center;
-  font-size: 23px;
+  font-size: 16px;
   line-height: 1.2;
   font-weight: 700;
 }
@@ -566,23 +565,23 @@ button {
 }
 
 .detail-stats h4 {
-  margin: 44px 0 12px;
-  font-size: 30px;
+  margin: 14px 0 6px;
+  font-size: 18px;
   line-height: 1.1;
   font-weight: 500;
 }
 
 .detail-stats ul {
-  margin: 0 0 42px 22px;
+  margin: 0 0 14px 22px;
   padding: 0;
-  font-size: 20px;
+  font-size: 14px;
   line-height: 1.15;
   font-weight: 600;
 }
 
 .detail-stats p {
   margin: 0;
-  font-size: 21px;
+  font-size: 14px;
   line-height: 1.15;
   font-weight: 600;
 }

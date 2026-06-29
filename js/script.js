@@ -153,6 +153,7 @@ if (troopCards.length && troopDetail) {
   const detailList = document.getElementById('detailList');
   const detailDesc = document.getElementById('detailDesc');
   let closeTimer;
+  let hoverTimer;
 
   const setDetail = (name) => {
     const troop = troopData[name];
@@ -181,6 +182,18 @@ if (troopCards.length && troopDetail) {
     setDetail(card.dataset.troop);
     troopDetail.classList.add('visible');
     troopDetail.setAttribute('aria-hidden', 'false');
+
+    const rect = card.getBoundingClientRect();
+    const popupWidth = Math.min(480, window.innerWidth - 16);
+    let left = rect.left + rect.width / 2 - popupWidth / 2;
+    const maxLeft = Math.max(8, window.innerWidth - popupWidth - 16);
+    if (left < 8) left = 8;
+    if (left > maxLeft) left = maxLeft;
+
+    const top = rect.top + window.scrollY - rect.height * 0.4;
+
+    troopDetail.style.left = left + 'px';
+    troopDetail.style.top = top + 'px';
   };
 
   const closeDetail = () => {
@@ -190,11 +203,14 @@ if (troopCards.length && troopDetail) {
   };
 
   troopCards.forEach((card) => {
-    card.addEventListener('mouseenter', () => openDetail(card));
+    card.addEventListener('mouseenter', () => {
+      hoverTimer = setTimeout(() => openDetail(card), 400);
+    });
     card.addEventListener('focus', () => openDetail(card));
     card.addEventListener('click', () => openDetail(card));
 
     card.addEventListener('mouseleave', () => {
+      clearTimeout(hoverTimer);
       closeTimer = setTimeout(() => {
         if (!troopDetail.matches(':hover')) {
           closeDetail();
