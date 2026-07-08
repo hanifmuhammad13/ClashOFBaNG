@@ -59,7 +59,8 @@ button {
   z-index: 50;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
+  gap: 18px;
   min-height: 75px;
   padding: 0 24px 0 22px;
   background: var(--sky);
@@ -83,11 +84,21 @@ button {
   object-fit: contain;
 }
 
+.header-brand {
+  color: white;
+  font-size: clamp(20px, 2.2vw, 30px);
+  line-height: 1;
+  font-weight: 900;
+  text-shadow: 0 3px 3px rgba(44, 80, 120, 0.35);
+  white-space: nowrap;
+}
+
 .main-nav {
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  gap: 24px;
+  gap: 16px;
+  margin-left: auto;
 }
 
 .nav-pill {
@@ -939,11 +950,17 @@ button {
   }
 
   .main-nav {
-    gap: 14px;
+    gap: 10px;
+  }
+
+  .header-brand {
+    font-size: 20px;
   }
 
   .nav-pill {
-    width: 102px;
+    width: 88px;
+    padding: 0 12px;
+    font-size: 14px;
   }
 
   .hero-carousel {
@@ -992,10 +1009,15 @@ button {
     min-height: 70px;
   }
 
+  .header-brand {
+    font-size: 20px;
+  }
+
   .nav-toggle {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    margin-left: auto;
   }
 
   .main-nav {
@@ -1155,6 +1177,10 @@ button {
   .nav-logo {
     width: 43px;
     height: 43px;
+  }
+
+  .header-brand {
+    font-size: 17px;
   }
 
   .hero-carousel {
